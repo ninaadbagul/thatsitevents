@@ -1,122 +1,150 @@
 * {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-    font-family: "Segoe UI", sans-serif;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  color: #333;
+  line-height: 1.6;
+}
+
+/* HERO */
+.hero {
+  height: 95vh;
+  background:
+    linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)),
+    url("assets/images/hero.jpeg") center / cover no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.hero-overlay {
+  color: #fff;
+  padding: 20px;
+}
+
+.hero h1 {
+  font-size: 3.2rem;
+}
+
+.tagline {
+  font-size: 1.3rem;
+  margin: 10px 0;
+}
+
+.location {
+  margin-bottom: 25px;
+}
+
+.cta {
+  background: #c49a6c;
+  padding: 14px 34px;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 30px;
+  font-weight: bold;
+}
+
+/* SECTIONS */
+.section {
+  padding: 70px 10%;
+}
+
+.section h2 {
+  color: #c49a6c;
+  margin-bottom: 20px;
+}
+
+.light {
+  background: #faf7f4;
+}
+
+/* GRID */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+}
+
+.card {
+  background: #fff;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+}
+
+.card h3 {
+  margin-bottom: 10px;
+}
+
+.card ul li {
+  margin-bottom: 8px;
+}
+
+/* GALLERY */
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 15px;
+}
+
+.gallery img {
+  width: 100%;
+  height: 260px;
+  object-fit: cover;
+  border-radius: 12px;
+  transition: transform 0.4s ease;
+}
+
+.gallery img:hover {
+  transform: scale(1.05);
+}
+
+/* WHY */
+.why li {
+  margin-bottom: 10px;
+}
+
+/* CONTACT */
+.contact {
+  text-align: center;
+}
+
+.actions {
+  margin-top: 20px;
+}
+
+.btn {
+  display: inline-block;
+  margin: 10px;
+  padding: 12px 28px;
+  background: #c49a6c;
+  color: #fff;
+  border-radius: 30px;
+  text-decoration: none;
+}
+
+.btn.outline {
+  background: transparent;
+  color: #c49a6c;
+  border: 2px solid #c49a6c;
+}
+
+/* FOOTER */
+footer {
+  background: #222;
+  color: #aaa;
+  text-align: center;
+  padding: 15px;
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+  .hero h1 {
+    font-size: 2.4rem;
   }
-  
-  body {
-    color: #333;
-    line-height: 1.6;
-  }
-  
-  .hero {
-    height: 90vh;
-    background: url("assets/images/hero.jpg") center/cover no-repeat;
-    position: relative;
-  }
-  
-  .overlay {
-    background: rgba(0,0,0,0.55);
-    height: 100%;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    color: #fff;
-    text-align: center;
-    padding: 20px;
-  }
-  
-  .overlay h1 {
-    font-size: 3rem;
-    margin-bottom: 10px;
-  }
-  
-  .overlay p {
-    font-size: 1.2rem;
-  }
-  
-  .location {
-    margin: 10px 0 25px;
-  }
-  
-  .cta {
-    background: #c49a6c;
-    color: #fff;
-    padding: 12px 28px;
-    text-decoration: none;
-    border-radius: 30px;
-    font-weight: bold;
-  }
-  
-  .section {
-    padding: 70px 10%;
-  }
-  
-  .section h2 {
-    margin-bottom: 20px;
-    color: #c49a6c;
-  }
-  
-  .light {
-    background: #faf7f4;
-  }
-  
-  .grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(250px,1fr));
-    gap: 25px;
-  }
-  
-  .card {
-    background: #fff;
-    padding: 25px;
-    border-radius: 12px;
-    box-shadow: 0 10px 25px rgba(0,0,0,0.05);
-  }
-  
-  .card h3 {
-    margin-bottom: 12px;
-    color: #444;
-  }
-  
-  .card ul li {
-    margin-bottom: 8px;
-  }
-  
-  .why li {
-    margin-bottom: 10px;
-  }
-  
-  .contact {
-    text-align: center;
-  }
-  
-  .contact-actions {
-    margin-top: 20px;
-  }
-  
-  .btn {
-    display: inline-block;
-    margin: 10px;
-    padding: 12px 26px;
-    background: #c49a6c;
-    color: #fff;
-    border-radius: 30px;
-    text-decoration: none;
-  }
-  
-  .btn.outline {
-    background: transparent;
-    color: #c49a6c;
-    border: 2px solid #c49a6c;
-  }
-  
-  footer {
-    background: #222;
-    color: #aaa;
-    text-align: center;
-    padding: 15px;
-  }
-  
+}
